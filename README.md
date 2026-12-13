@@ -100,7 +100,7 @@ You can also write to [me@aadhil.dev](mailto:me@aadhil.dev), or use **Send Feedb
 | App Store Listing | [QRQoder](https://apps.apple.com/app/id6824455141) (coming soon) |
 | Flathub Listing | QR Qoder (coming soon) |
 | Privacy Policy (iPhone, iPad and Mac) | [aadhil.dev/qrqoder-apple/privacy](https://aadhil.dev/qrqoder-apple/privacy) |
-| Privacy Statement (Linux) | In the app: Preferences > Privacy statement |
+| Privacy Policy (Linux) | [aadhil.dev/qrqoder-linux/privacy](https://aadhil.dev/qrqoder-linux/privacy) |
 | Report an Issue | [Open an Issue](../../issues/new/choose) |
 | View All Issues | [Issue Tracker](../../issues) |
 
